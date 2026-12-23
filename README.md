@@ -24,4 +24,4 @@ A Lux se atualiza sozinha a partir desta página. Dá para desligar nos Ajustes.
 
 ## Créditos
 
-Python (PSF), comtypes (MIT), cx_Freeze (PSF) e a letra Figtree (OFL).
+Python (PSF), comtypes (MIT) e a letra Figtree (OFL).
