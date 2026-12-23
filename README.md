@@ -2,14 +2,14 @@
 
 Assistente por voz para Windows. Você fala, ela faz no computador. Só pede o seu sim no que é sério: senha, apagar, pagar, instalar, enviar mensagem ou usar o terminal.
 
-**[Baixar a Lux 0.8.0](https://github.com/peixotodavy831-stack/lux-app/raw/main/Lux-0.8.0.msi)** (arquivo `.msi`, cerca de 41 MB, para Windows 10 e 11 de 64 bits)
+**[Baixar a Lux 0.8.1](https://github.com/peixotodavy831-stack/lux-app/raw/main/Lux-0.8.1.msi)** (arquivo `.msi`, cerca de 41 MB, para Windows 10 e 11 de 64 bits)
 
 ![A ilha e os ajustes da Lux](lux.png)
 
 ## Como começar
 
 1. Abra o `.msi`. Não precisa de senha de administrador. A Lux ainda não tem assinatura digital, então o Windows avisa que o fornecedor é desconhecido. Não desligue nenhuma proteção para instalar.
-2. Nos Ajustes, clique em **Pegar uma chave no site**, crie uma conta grátis na Groq, cole a chave, clique em **Conectar** e em **Salvar**. Não precisa de cartão.
+2. Nos Ajustes, clique em **Pegar uma chave no site**, crie uma conta grátis na Groq, copie a chave e cole com Ctrl+V. Ela reconhece a empresa e conecta sozinha; depois é só **Salvar**. Não precisa de cartão. Tem chave de outra IA? Deixe em **Todas** e cole também: ela usa as duas.
 3. Ainda nos Ajustes, clique em **Ensinar minha voz** e leia o texto. Depois disso ela obedece só a você, mesmo com música tocando.
 4. Diga "Ei, Lux, organiza a pasta Downloads". Ela já abre ouvindo, sem clique. Para calar o microfone, use o botão da ilha ou Ctrl+Alt+L.
 
