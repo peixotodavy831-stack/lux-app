@@ -2,7 +2,7 @@
 
 Assistente por voz para Windows. Você fala, ela faz no computador. Só pede o seu sim no que é sério: senha, apagar, pagar, instalar, enviar mensagem ou usar o terminal.
 
-**[Baixar a Lux 0.5.0](https://github.com/peixotodavy831-stack/lux-app/raw/main/Lux-0.5.0.msi)** (arquivo `.msi`, cerca de 41 MB, para Windows 10 e 11 de 64 bits)
+**[Baixar a Lux 0.6.0](https://github.com/peixotodavy831-stack/lux-app/raw/main/Lux-0.6.0.msi)** (arquivo `.msi`, cerca de 41 MB, para Windows 10 e 11 de 64 bits)
 
 ![A ilha e os ajustes da Lux](lux.png)
 
@@ -13,12 +13,20 @@ Assistente por voz para Windows. Você fala, ela faz no computador. Só pede o s
 3. Ainda nos Ajustes, clique em **Ensinar minha voz** e leia o texto. Depois disso ela obedece só a você, mesmo com música tocando.
 4. Clique em **Falar** e chame: "Lux, organiza a pasta Downloads".
 
+Outras coisas que ela entende:
+
+- "Abre o Chrome e pesquisa notícias de hoje."
+- "Lê o que o Claude falou e faz." Ela lê a janela, mostra o plano e cumpre um passo por vez. Se travar, diga "Lux, continua".
+- "Usa o Blender e faz uma cadeira de madeira." A cena é salva em Documentos, Lux, Blender, sem trocar os seus arquivos.
+- "Abre o trabalho de história." Ela acha o arquivo pelo nome.
+
 "Lux, para" ou Esc duas vezes param tudo.
 
 ## O que sai do seu computador
 
 - Com a escuta ligada, o som das frases faladas perto do microfone vai para a Groq, para virar texto.
 - Quando você dá uma ordem, vão também os textos da janela da frente, os nomes das suas pastas e os trechos da memória que tenham a ver com o assunto. Feche banco e conversas antes.
+- Quando você manda ler uma janela, o texto dela vai para a IA. Quando a Lux precisa usar o mouse num programa sem botões legíveis, vai uma foto só dessa janela.
 - Depois que ela aprende a sua voz, a fala de outras pessoas é descartada aqui mesmo, quase sempre.
 - A gravação da sua voz não é guardada. Ficam só 192 números que a descrevem, neste computador, e você pode apagá-los nos Ajustes.
 - A chave fica no cofre do Windows.
