@@ -2,7 +2,7 @@
 
 Assistente por voz para Windows. Você fala, ela faz no computador. Só pede o seu sim no que é sério: senha, apagar, pagar, instalar, enviar mensagem ou usar o terminal.
 
-**[Baixar a Lux 0.4.0](https://github.com/peixotodavy831-stack/lux-app/raw/main/Lux-0.4.0.msi)** (arquivo `.msi`, cerca de 50 MB, para Windows 10 e 11 de 64 bits)
+**[Baixar a Lux 0.4.0](https://github.com/peixotodavy831-stack/lux-app/raw/main/Lux-0.4.0.msi)** (arquivo `.msi`, cerca de 41 MB, para Windows 10 e 11 de 64 bits)
 
 ![A ilha e os ajustes da Lux](lux.png)
 
