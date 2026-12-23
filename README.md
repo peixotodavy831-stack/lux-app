@@ -2,7 +2,7 @@
 
 Assistente por voz para Windows. Você fala, ela faz no computador, e pede o seu sim antes de cada passo.
 
-**[Baixar a Lux 0.3.0](https://github.com/peixotodavy831-stack/lux-app/raw/main/Lux-0.3.0.msi)** (arquivo `.msi`, cerca de 12 MB, para Windows 10 e 11 de 64 bits)
+**[Baixar a Lux 0.3.1](https://github.com/peixotodavy831-stack/lux-app/raw/main/Lux-0.3.1.msi)** (arquivo `.msi`, cerca de 12 MB, para Windows 10 e 11 de 64 bits)
 
 ![A ilha e os ajustes da Lux](lux.png)
 
