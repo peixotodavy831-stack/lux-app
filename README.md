@@ -4,7 +4,7 @@ Assistente por voz para Windows. Você fala, ela faz no computador. Só pede o s
 
 **[Baixar a Lux 0.7.0](https://github.com/peixotodavy831-stack/lux-app/raw/main/Lux-0.7.0.msi)** (arquivo `.msi`, cerca de 41 MB, para Windows 10 e 11 de 64 bits)
 
-A versão 0.8.1 está pausada: o Microsoft Defender passou a barrar o instalador, que ainda não tem assinatura digital, e pedimos a revisão da Microsoft. Se o seu antivírus barrar qualquer versão, não a libere; avise a gente.
+A versão 0.8.1 está pausada: o Microsoft Defender passou a barrar o instalador, que ainda não tem assinatura digital. Ela volta depois da revisão da Microsoft. Se o seu antivírus barrar qualquer versão, não a libere; avise a gente.
 
 ![A ilha e os ajustes da Lux](lux.png)
 
